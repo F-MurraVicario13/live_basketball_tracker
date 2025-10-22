@@ -1,0 +1,4 @@
+timestamp,quarter,player,action_type,shot_type,made,contested,location_x,location_y,assisted_by,turnover_type,foul_type,details,game_file
+22:06:35,1,#3 Fernando,Turnover,,,,,,,Bad Pass,,,game_001_Bruh_2025-10-21.csv
+22:06:44,1,#3 Fernando,Assist,,,,,,#2 Ethan,,,,game_001_Bruh_2025-10-21.csv
+22:06:56,3,#2 Ethan,Turnover,,,,,,,Bad Pass,,,game_001_Bruh_2025-10-21.csv
